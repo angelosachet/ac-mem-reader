@@ -1,0 +1,23 @@
+cmake_minimum_required(VERSION 3.10)
+
+# Set the project name
+project(ACMemoryReader)
+
+# Set the C++ standard
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED True)
+
+# Include directories
+include_directories(include)
+
+# Source files
+set(SOURCES
+    src/main.cpp
+    src/ACMemoryReader.cpp
+)
+
+# Create the executable
+add_executable(ACMemoryReader ${SOURCES})
+
+# Link necessary libraries
+target_link_libraries(ACMemoryReader ws2_32)
